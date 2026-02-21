@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Node.js (for Pokemon Showdown server)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Pokemon Showdown specific
+server/server/logs/
+server/server/replays/
+*.replay
+server/server/config/config.js
+server/server/config/usergroups.csv
+server/server/config/chatrooms.json
+
+# Battle logs
+server/client/replays/
+*.battle
+
+# Temporary files
+*.tmp
+*.temp
